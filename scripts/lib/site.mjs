@@ -25,9 +25,9 @@ export const BRAND = { cs: 'Bejby bez alergií', en: 'Baby Without Allergies' };
 
 // Topic-specific app CTA, shared by legacy articles (by slug) and guide articles (by category).
 export const CTA = {
-  signs: { eyebrow: 'Deník příznaků a jídla', heading: 'Zapisujte příznaky a jídlo do deníku', text: 'V aplikaci Bejby bez alergií zapíšete ekzém, bříško, stolici i spánek za pár vteřin – a snáz uvidíte, po které potravině se potíže opakují.' },
-  eczema: { eyebrow: 'Kalendář projevů', heading: 'Sledujte ekzém miminka a hledejte spouštěče', text: 'Zapisujte stav kůže spolu s jídlem, nemocí i růstem zoubků. Aplikace Bejby bez alergií vám pomůže vidět souvislosti a projít eliminačně-expoziční dietou krok za krokem.' },
-  diet: { eyebrow: 'Eliminační dieta krok za krokem', heading: 'Projděte eliminační dietou s jasným plánem', text: 'Aplikace Bejby bez alergií vás vede jednoduchými denními kroky – od hlavních podezřelých přes testování až po trénink alergenů – a nabízí recepty vhodné pro aktuální fázi diety.' },
+  signs: { eyebrow: 'Deník příznaků a jídla', heading: 'Zapisuj příznaky a jídlo do deníku', text: 'V aplikaci Bejby bez alergií zapíšeš ekzém, bříško, stolici i spánek za pár vteřin – a snáz uvidíš, po které potravině se potíže opakují.' },
+  eczema: { eyebrow: 'Kalendář projevů', heading: 'Sleduj ekzém miminka a hledej spouštěče', text: 'Zapisuj stav kůže spolu s jídlem, nemocí i růstem zoubků. Aplikace Bejby bez alergií ti pomůže vidět souvislosti a projít eliminačně-expoziční dietou krok za krokem.' },
+  diet: { eyebrow: 'Eliminační dieta krok za krokem', heading: 'Projdi eliminační dietou s jasným plánem', text: 'Aplikace Bejby bez alergií tě vede jednoduchými denními kroky – od hlavních podezřelých přes testování až po trénink alergenů – a nabízí recepty vhodné pro aktuální fázi diety.' },
 };
 export const CATEGORY_CTA = { 'potravinova-alergie': CTA.signs, 'eliminacni-dieta': CTA.diet, ekzem: CTA.eczema, 'specificka-temata': CTA.signs };
 export const CTA_EN = {
@@ -209,6 +209,7 @@ ${siteFooter(lang)}
 (function(){const burger=document.getElementById('burger');const mobileNav=document.getElementById('mobileNav');if(!burger||!mobileNav)return;burger.addEventListener('click',()=>{const isOpen=burger.getAttribute('aria-expanded')==='true';burger.setAttribute('aria-expanded',String(!isOpen));mobileNav.hidden=isOpen;});mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{burger.setAttribute('aria-expanded','false');mobileNav.hidden=true;}));})();
 (function(){const y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();})();
 </script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>`;
 }
@@ -220,7 +221,7 @@ export function storeBadges(lang, campaign) {
 
 // Simple download block, same as on the homepage: heading + store badges (cta text kept for callers, not shown).
 export function appCta(lang, cta, campaign) {
-  return `<section class="download download--inline"><h2>${lang === 'en' ? 'Download the app' : 'Stáhněte si aplikaci'}</h2>${storeBadges(lang, campaign)}</section>`;
+  return `<section class="download download--inline"><h2>${lang === 'en' ? 'Download the app' : 'Stáhni si aplikaci'}</h2>${storeBadges(lang, campaign)}</section>`;
 }
 
 export async function write(relPath, html) {

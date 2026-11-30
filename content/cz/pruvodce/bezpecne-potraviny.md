@@ -29,7 +29,7 @@ Mezi obvykle dobře snášené patří (zejména **tepelně upravené**):
 - červená řepa,
 - pastinák.
 
-Zeleninu můžete podávat:
+Zeleninu můžeš podávat:
 
 - v polévkách (krémových i vývarech),
 - jako přílohu,

@@ -120,7 +120,7 @@ K jeho zmírnění nebo zastavení pomáhá především:
 
 Právě kombinace těchto kroků dává největší smysl – ne potlačování příznaků, ale **řešení příčin**.
 
-Tato aplikace je vytvořená tak, aby vás tímto procesem provedla **krok za krokem** – od prvních podezření, přes práci s alergeny až po dlouhodobé zklidnění organismu. Správně vedeným postupem lze atopický pochod **výrazně zmírnit nebo v některých případech zcela zastavit**.
+Tato aplikace je vytvořená tak, aby tě tímto procesem provedla **krok za krokem** – od prvních podezření, přes práci s alergeny až po dlouhodobé zklidnění organismu. Správně vedeným postupem lze atopický pochod **výrazně zmírnit nebo v některých případech zcela zastavit**.
 
 **Shrnutí**
 

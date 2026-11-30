@@ -225,7 +225,7 @@ U alergie jde o zánětlivou reakci imunitního systému. Reakce nemusí závise
 
 ## **Kdy vyhledat lékaře?**
 
-Lékaře vyhledejte zejména tehdy, pokud se objeví:
+Lékaře vyhledej zejména tehdy, pokud se objeví:
 
 - krev ve stolici
 - dítě neprospívá

@@ -17,7 +17,7 @@ Svědění vzniká kombinací několika vlivů:
 
 ### **Denní tipy – jak svědění zvládat během dne**
 
-**Nezakazujte škrábání, přesměrujte ho**
+**Nezakazuj škrábání, přesměruj ho**
 
 Zakazování svědění zvyšuje stres a často vede k ještě silnější reakci.
 
@@ -35,7 +35,7 @@ Zinkové masti:
 - jsou vhodné při zarudnutí,
 - lze použít jak **koupené**, tak **domácí** (co nejjednodušší složení).
 
-Nanášejte lokálně, v tenké vrstvě.
+Nanášej lokálně, v tenké vrstvě.
 
 **Vlhké zábaly při vzplanutí**
 
@@ -51,9 +51,9 @@ Velmi účinné při silném svědění:
 Nejde o léčbu, ale o jemnou podporu:
 
 - například **rooibos**
-- vždy sledujte individuální reakci dítěte.
+- vždy sleduj individuální reakci dítěte.
 
-**Myslete na příčinu**
+**Mysli na příčinu**
 
 Pokud se svědění opakuje, je důležité hledat příčinu:
 

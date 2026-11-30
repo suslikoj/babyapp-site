@@ -1,6 +1,6 @@
 # **PŠENICE vs. LEPEK**
 
-## **Na co reagujete?**
+## **Na co dítě reaguje?**
 
 Pšenice a lepek jsou často zaměňované pojmy. Ve skutečnosti jde o **dvě odlišné věci**, které způsobují **zcela rozdílné typy reakcí**. Správné pochopení rozdílu pomůže rodičům při orientaci v eliminaci a testování jednotlivých potravin.
 

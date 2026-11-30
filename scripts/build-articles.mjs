@@ -17,7 +17,7 @@ const pages = [
     input: 'content/cz/eczema_cz.md', output: 'eczema/index.html',
     hero: '/assets/article-eczema.jpg', heroWebp: '/assets/article-eczema.webp', heroSize: [4000, 6000],
     heroAlt: 'Ruka s drobnou červenou vyrážkou na kůži',
-    cta: { eyebrow: 'Kalendář projevů', heading: 'Sledujte ekzém miminka a hledejte spouštěče', text: 'Zapisujte stav kůže spolu s jídlem, nemocí i růstem zoubků. Aplikace Bejby bez alergií vám pomůže vidět souvislosti a projít eliminačně-expoziční dietou krok za krokem.' },
+    cta: { eyebrow: 'Kalendář projevů', heading: 'Sleduj ekzém miminka a hledej spouštěče', text: 'Zapisuj stav kůže spolu s jídlem, nemocí i růstem zoubků. Aplikace Bejby bez alergií ti pomůže vidět souvislosti a projít eliminačně-expoziční dietou krok za krokem.' },
     nav: NAV_CS,
   },
   {
@@ -27,7 +27,7 @@ const pages = [
     input: 'content/cz/signs_cz.md', output: 'signs/index.html',
     hero: '/assets/article-signs.png', heroWebp: '/assets/article-signs.webp', heroSize: [613, 393],
     heroAlt: 'Miminko se zarudlou tvářičkou',
-    cta: { eyebrow: 'Deník příznaků a jídla', heading: 'Zapisujte příznaky a jídlo do deníku', text: 'V aplikaci Bejby bez alergií zapíšete ekzém, bříško, stolici i spánek za pár vteřin – a snáz uvidíte, po které potravině se potíže opakují.' },
+    cta: { eyebrow: 'Deník příznaků a jídla', heading: 'Zapisuj příznaky a jídlo do deníku', text: 'V aplikaci Bejby bez alergií zapíšeš ekzém, bříško, stolici i spánek za pár vteřin – a snáz uvidíš, po které potravině se potíže opakují.' },
     nav: NAV_CS,
   },
   {
@@ -37,7 +37,7 @@ const pages = [
     input: 'content/cz/main_cz.md', output: 'main-suspects/index.html',
     hero: '/assets/article-main.jpg', heroWebp: '/assets/article-main.webp', heroSize: [3456, 3456],
     heroAlt: 'Volská oka a sklenice mléka – vejce a mléko patří mezi hlavní podezřelé potraviny',
-    cta: { eyebrow: 'Eliminační dieta krok za krokem', heading: 'Projděte 1. fází diety s jasným plánem', text: 'Aplikace Bejby bez alergií vás 14 dní vede jednoduchými denními kroky, pomáhá sledovat, jestli se stav miminka zlepšuje, a nabízí recepty vhodné pro aktuální fázi diety.' },
+    cta: { eyebrow: 'Eliminační dieta krok za krokem', heading: 'Projdi 1. fází diety s jasným plánem', text: 'Aplikace Bejby bez alergií tě 14 dní vede jednoduchými denními kroky, pomáhá sledovat, jestli se stav miminka zlepšuje, a nabízí recepty vhodné pro aktuální fázi diety.' },
     nav: NAV_CS,
   },
   {
@@ -191,7 +191,7 @@ function authorBox(lang) {
 
 function medicalNote(lang) {
   const isEn = lang === 'en';
-  return `<aside class="medical-note"><strong>${isEn ? 'Health notice' : 'Zdravotní upozornění'}</strong><p>${isEn ? 'This article is educational and does not replace diagnosis or care from a doctor. Seek urgent medical help for breathing difficulties, swelling or suspected anaphylaxis.' : 'Článek má vzdělávací charakter a nenahrazuje diagnózu ani péči lékaře. Při dušnosti, otoku nebo podezření na anafylaxi volejte neprodleně zdravotnickou pomoc.'}</p><a href="${isEn ? '/en/medical-disclaimer/' : '/medical-disclaimer/'}">${isEn ? 'Full health notice' : 'Celé zdravotní upozornění'}</a></aside>`;
+  return `<aside class="medical-note"><strong>${isEn ? 'Health notice' : 'Zdravotní upozornění'}</strong><p>${isEn ? 'This article is educational and does not replace diagnosis or care from a doctor. Seek urgent medical help for breathing difficulties, swelling or suspected anaphylaxis.' : 'Článek má vzdělávací charakter a nenahrazuje diagnózu ani péči lékaře. Při dušnosti, otoku nebo podezření na anafylaxi volej neprodleně zdravotnickou pomoc.'}</p><a href="${isEn ? '/en/medical-disclaimer/' : '/medical-disclaimer/'}">${isEn ? 'Full health notice' : 'Celé zdravotní upozornění'}</a></aside>`;
 }
 
 function articleMeta(lang) {
@@ -286,7 +286,7 @@ function relatedCards(lang, categorySlug, currentHref) {
 
 // ── Legacy articles (/eczema/, /signs/, /main-suspects/ + EN) ──────────
 
-const LEGACY_CTA = { eczema: CTA.eczema, signs: CTA.signs, 'main-suspects': { ...CTA.diet, heading: 'Projděte 1. fází diety s jasným plánem', text: 'Aplikace Bejby bez alergií vás 14 dní vede jednoduchými denními kroky, pomáhá sledovat, jestli se stav miminka zlepšuje, a nabízí recepty vhodné pro aktuální fázi diety.' } };
+const LEGACY_CTA = { eczema: CTA.eczema, signs: CTA.signs, 'main-suspects': { ...CTA.diet, heading: 'Projdi 1. fází diety s jasným plánem', text: 'Aplikace Bejby bez alergií tě 14 dní vede jednoduchými denními kroky, pomáhá sledovat, jestli se stav miminka zlepšuje, a nabízí recepty vhodné pro aktuální fázi diety.' } };
 
 function legacyArticlePage(page, bodyHtml, sourcesHtml) {
   const isEn = page.lang === 'en';
@@ -471,8 +471,8 @@ const ABOUT = {
   cs: {
     path: '/o-projektu/', source: 'content/cz/o-projektu.md', eyebrow: 'O projektu', h1: 'O aplikaci Bejby bez alergií',
     photoAlt: 'Jiřina Brázdová, autorka aplikace Bejby bez alergií', signatureLabel: 'Podpis', signature: 'Máma, která si tím sama prošla a rozhodla se vytvořit nástroj, který může pomoct i dalším rodičům.',
-    contactId: 'kontakt', contact: 'Kontakt', contactText: 'Máte dotaz, nápad nebo zpětnou vazbu k aplikaci? Napište mi.',
-    cta: { eyebrow: 'Bejby bez alergií', heading: 'Vyzkoušejte aplikaci', text: 'Deník příznaků a jídla, eliminační dieta krok za krokem, testování alergenů a recepty – na jednom místě.' }, campaign: 'o-projektu-cz',
+    contactId: 'kontakt', contact: 'Kontakt', contactText: 'Máš dotaz, nápad nebo zpětnou vazbu k aplikaci? Napiš mi.',
+    cta: { eyebrow: 'Bejby bez alergií', heading: 'Vyzkoušej aplikaci', text: 'Deník příznaků a jídla, eliminační dieta krok za krokem, testování alergenů a recepty – na jednom místě.' }, campaign: 'o-projektu-cz',
     title: 'O aplikaci Bejby bez alergií – příběh a kontakt',
     description: 'Jak vznikla aplikace Bejby bez alergií: příběh mámy dítěte s ekzémem a potravinovými alergiemi, proč aplikace vznikla a jak mě kontaktovat.',
     jobTitle: 'výživová poradkyně',

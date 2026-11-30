@@ -71,4 +71,4 @@ Přesto může alergie vzniknout i tehdy, když děláme všechno „správně�
 
 Dobrou zprávou je, že s potravinovými alergiemi dnes umíme pracovat a ve spoustě případů lze postupně podpořit jejich **vyhasnutí**.
 
-**Tato aplikace je vytvořená proto, aby Vás na této cestě provázela a pomáhala Vám krok za krokem.**
+**Tato aplikace je vytvořená proto, aby tě na této cestě provázela a pomáhala ti krok za krokem.**

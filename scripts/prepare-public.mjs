@@ -33,6 +33,7 @@ const copyTargets = [
 const requiredAssetFiles = [
   'styles.css',
   'main.js',
+  'consent.js',
 ];
 
 await fs.rm(publicDir, { recursive: true, force: true });

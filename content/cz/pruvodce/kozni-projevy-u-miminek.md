@@ -41,7 +41,7 @@ U dětí s ekzémem je impetigo častější, protože:
 - kožní bariéra je oslabená,
 - kůže je náchylnější k infekci.
 
-V tomto případě **nelze řešit pouze dietu nebo mazání** – je nutné nejprve zvládnout infekci. S podezřením zajděte k pediatrovi či kožnímu lékaři, který vám udělá stěr a na základě výsledků určí léčbu.
+V tomto případě **nelze řešit pouze dietu nebo mazání** – je nutné nejprve zvládnout infekci. S podezřením zajdi k pediatrovi či kožnímu lékaři, který udělá stěr a na základě výsledků určí léčbu.
 
 ### **Seboroická dermatitida (mléčná krusta)**
 

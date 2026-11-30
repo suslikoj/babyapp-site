@@ -7,8 +7,8 @@ Díky testování není nutné držet zbytečně dlouho omezený jídelníček a
 
 ## **Kdy s testováním začít**
 
-- Pokud se stav dítěte po první fázi diety **výrazně zlepšil nebo projevy vymizely**, můžete s testováním začít.
-- Pokud ke zlepšení nedošlo a absolvovali jste fázi kompletního vyloučení, testování začíná **bez čekání na další zlepšení** – návrat potravin je v tomto případě často tím, co stav posune dál.
+- Pokud se stav dítěte po první fázi diety **výrazně zlepšil nebo projevy vymizely**, můžeš s testováním začít.
+- Pokud ke zlepšení nedošlo ani po fázi kompletního vyloučení, testování začíná **bez čekání na další zlepšení** – návrat potravin je v tomto případě často tím, co stav posune dál.
 
 ## **Jak testování probíhá**
 
@@ -16,17 +16,17 @@ Alergeny se **testují postupně, jeden po druhém**.
 
 Postup je jednoduchý:
 
-1. vyberete jeden alergen,
-2. zařadíte jej do stravy podle doporučeného dávkování,
-3. sledujete reakci,
-4. vyhodnotíte výsledek a teprve poté pokračujete na další.
+1. vybereš jeden alergen,
+2. zařadíš jej do stravy podle doporučeného dávkování,
+3. sleduješ reakci,
+4. vyhodnotíš výsledek a teprve poté pokračuješ na další.
 
-Pokud alergen **projde bez reakce**, můžete jej zařadit zpět do jídelníčku.  
+Pokud alergen **projde bez reakce**, můžeš jej zařadit zpět do jídelníčku.  
 Pokud vyvolá reakci, testování se přeruší a pokračuje se až po zklidnění stavu dalším alergenem (přibližně 2-3 dny).
 
 ## **Testování přes mateřské mléko a přímo**
 
-Pokud kojíte, je vhodné:
+Pokud kojíš, je vhodné:
 
 - nejprve testovat alergen **přes mateřské mléko**,
 - a teprve pokud nedojde k reakci, zařadit alergen **přímo dítěti**.
@@ -45,12 +45,12 @@ Většinou stačí **3 dny**:
 U miminek a citlivých dětí se začíná **velmi malým množstvím** – někdy stačí jen ochutnání.  
 Cílem není vyvolat silnou reakci, ale **rozpoznat, zda k reakci dochází**.
 
-## **Co dělat, pokud si nejste jistí**
+## **Co dělat, když výsledek není jasný**
 
-Pokud si výsledkem testu nejste jistí:
+Pokud výsledek testu není jednoznačný:
 
-- alergen dočasně vyřaďte,
-- po čase jej **otestujte znovu**.
+- alergen dočasně vyřaď,
+- po čase jej **otestuj znovu**.
 
 Reakce se mohou měnit v čase – jak se střeva hojí a imunita zraje, **pravděpodobnost tolerance se zvyšuje**. Je možné, že reakci nemusel způsobit alergen, ale nějaký vnější vliv (zuby, nemoc,..). To lze rozpoznat, tak, že ani po pár dnech po požití alergenu se stav nezlepšil.
 
@@ -68,9 +68,9 @@ Přesto se později vyplatí jednotlivé potraviny **vyzkoušet samostatně**.
 
 Pokud se objeví reakce:
 
-- testování ihned ukončete,
-- vyčkejte na návrat k původnímu stavu (obvykle 1–3 dny),
-- teprve poté pokračujte dalším testem.
+- testování ihned ukonči,
+- vyčkej na návrat k původnímu stavu (obvykle 1–3 dny),
+- teprve poté pokračuj dalším testem.
 
 Krátká pauza mezi testy je běžnou a důležitou součástí procesu.
 
@@ -85,7 +85,7 @@ U alergenů, které neprošly:
 
 Právě pravidelný, kontrolovaný kontakt s alergenem pomáhá organismu **učit se toleranci**, to vše až po skončení testování.
 
-## **Testování opakujte**
+## **Testování opakuj**
 
 Testování má smysl **opakovat každé 2–3 měsíce**.
 
@@ -100,7 +100,7 @@ Díky opakovanému testování:
 - dieta se stává méně omezující,
 - a tělo má šanci alergii skutečně překonat.
 
-## **Nebojte se testovat**
+## **Neboj se testovat**
 
 Testování není chyba ani risk.  
 Je to **způsob komunikace s tělem**.

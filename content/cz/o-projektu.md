@@ -38,7 +38,7 @@ Záznamy pomáhají tyto souvislosti lépe vidět.
 
 Aplikace se od svého začátku postupně mění. Přidávám nové funkce, recepty a informace a snažím se ji dál stavět podle toho, co rodičům v reálném životě opravdu pomáhá.
 
-Vedle aplikace proto postupně vzniká i tento web. Chci na něm jednotlivá témata vysvětlovat podrobněji a vytvořit místo, kam se rodiče mohou vracet i mimo aplikaci. Najdete tu [průvodce](/pruvodce/) potravinovými alergiemi, ekzémem, eliminační dietou, testováním a zařazováním alergenů, ale také [recepty](/recepty/) a praktické články.
+Vedle aplikace proto postupně vzniká i tento web. Chci na něm jednotlivá témata vysvětlovat podrobněji a vytvořit místo, kam se rodiče mohou vracet i mimo aplikaci. Najdeš tu [průvodce](/pruvodce/) potravinovými alergiemi, ekzémem, eliminační dietou, testováním a zařazováním alergenů, ale také [recepty](/recepty/) a praktické články.
 
 ## Proč právě „Bejby bez alergií“?
 
