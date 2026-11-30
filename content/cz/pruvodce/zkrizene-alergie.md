@@ -86,11 +86,11 @@ Nebo:
 
 ### **Co z toho plyne pro rodiče?**
 
- **1. Nevyřazujte potraviny jen na základě testů**
+ **1. Nevyřazuj potraviny jen na základě testů**
 
 Zkřížená senzibilizace je běžná a často bez potíží.
 
- **2. Sledujte skutečné reakce, ne teorie**
+ **2. Sleduj skutečné reakce, ne teorie**
 
 Dítě může mít pozitivní test na 10 potravin, ale reálně vadí třeba jen jedna.
 

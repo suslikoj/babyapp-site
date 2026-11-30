@@ -1,9 +1,9 @@
 # **2. fáze eliminační diety - Kompletní vyloučení**
 
-Do této fáze vstupujete ve chvíli, kdy se **stav dítěte po [první fázi](/main-suspects/) nezlepšil**, případně se zlepšil jen minimálně nebo se dokonce zhoršil.  
+Do této fáze vstupuješ ve chvíli, kdy se **stav dítěte po [první fázi](/main-suspects/) nezlepšil**, případně se zlepšil jen minimálně nebo se dokonce zhoršil.  
 To znamená, že spouštěč obtíží pravděpodobně neleží pouze mezi hlavními podezřelými.
 
-Vyřadíte veškeré potencionální alergeny na pár dní a následně ihned přecházíte na testování.
+Vyřadíš veškeré potencionální alergeny na pár dní a následně ihned přecházíš na testování.
 
 ## **Jak dlouho fáze trvá**
 
@@ -16,14 +16,14 @@ Dlouhodobé vyřazování velkého množství potravin **není cílem** a může
 
 Po dobu kompletního vyloučení:
 
-- dodržujete zásady eliminační diety velmi důsledně,
-- zaměřujete se na jednoduchá, výživná jídla,
-- dbáte na dostatečný příjem zelené zeleniny,
-- podporujete střevní mikrobiom (např. vhodnými probiotiky).
+- dodržuješ zásady eliminační diety velmi důsledně,
+- zaměřuješ se na jednoduchá, výživná jídla,
+- dbáš na dostatečný příjem zelené zeleniny,
+- podporuješ střevní mikrobiom (např. vhodnými probiotiky).
 
 Jakmile se stav zlepší, **nečeká se** – ihned se přechází k testování alergenů a jejich postupnému návratu do stravy.
 
-## **Co můžete během této fáze jíst**
+## **Co můžeš během této fáze jíst**
 
 ### **Zelenina – základ celé fáze**
 
@@ -40,7 +40,7 @@ Patří sem zejména:
 - řepa, fenykl, zázvor,
 - bylinky (bazalka, petržel, pažitka, kopr, libeček aj.).
 
-Zeleninu můžete jíst **syrovou i tepelně upravenou**, v polévkách, kaších, pyré, přílohách, salátech nebo ji přidávat do jídel i nápojů.
+Zeleninu můžeš jíst **syrovou i tepelně upravenou**, v polévkách, kaších, pyré, přílohách, salátech nebo ji přidávat do jídel i nápojů.
 
 ### **Ovoce**
 
@@ -55,7 +55,7 @@ Povolené jsou zejména:
 - avokádo
 
 Ovoce lze podávat **čerstvé, vařené, dušené, pečené, sušené**, případně ve formě přesnídavek, džemů nebo sirupů.  
-U miminek můžete pro větší jistotu začít **tepelně upraveným ovocem**.
+U miminek můžeš pro větší jistotu začít **tepelně upraveným ovocem**.
 
 ### **Maso**
 
@@ -71,7 +71,7 @@ Vhodné je zejména:
 
 ### **Obiloviny a pseudoobiloviny**
 
-I bez pšenice a ovsa máte stále mnoho možností:
+I bez pšenice a ovsa máš stále mnoho možností:
 
 - rýže,
 - pohanka, quinoa, amarant,
@@ -79,7 +79,7 @@ I bez pšenice a ovsa máte stále mnoho možností:
 - kukuřice,
 - žito a ječmen (doporučuje se je nevyřazovat úplně – udržují kontakt s lepkem),
 
-Používat je můžete:
+Používat je můžeš:
 
 - jako přílohy,
 - ve formě kaší,
@@ -103,7 +103,7 @@ Tyto potraviny **nenahrazují plnohodnotná jídla**, ale občasné malé množs
 Uzeniny nejsou v této fázi vhodné.  
 Často obsahují přidané látky, které mohou zhoršovat ekzém nebo vyvolávat reakce.
 
-Pokud potřebujete maso na pečivo, je lepší:
+Pokud potřebuješ maso na pečivo, je lepší:
 
 - připravit si domácí pečené maso,
 - použít kvalitní tuk (např. sádlo),
@@ -111,7 +111,7 @@ Pokud potřebujete maso na pečivo, je lepší:
 
 ## **Co bude následovat**
 
-Ihned po pár dnech začnete s testováním, i pokud nedošlo k výraznému zlepšení, k němu může dojít až se zařazením správných potravin, a to zjistíme v další fázi, nepokračuje se dál v přísném vyřazování.  
+Ihned po pár dnech začneš s testováním, i pokud nedošlo k výraznému zlepšení, k němu může dojít až se zařazením správných potravin, a to zjistíme v další fázi, nepokračuje se dál v přísném vyřazování.  
 Následuje **fáze testování alergenů**, kde se potraviny **systematicky a kontrolovaně vracejí zpět do stravy**.
 
-Aplikace vás celým procesem povede a pomůže vám **najít skutečné příčiny obtíží**.
+Aplikace tě celým procesem povede a pomůže ti **najít skutečné příčiny obtíží**.

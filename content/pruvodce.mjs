@@ -133,7 +133,7 @@ export const articles = [
     summary: 'Kompletní vyloučení přichází, když se stav dítěte po první fázi diety nezlepšil. Je nejpřísnější, ale krátké – drží se 4–5 dní, maximálně 7 dní. Základem je zelenina, dále povolené ovoce, maso a obiloviny. Hned potom následuje testování alergenů.',
     faq: [
       { q: 'Jak dlouho trvá 2. fáze eliminační diety?', a: '4–5 dní, maximálně 7 dní, nikdy déle. Dlouhodobé vyřazování velkého množství potravin není cílem a může být kontraproduktivní.' },
-      { q: 'Co jíst při kompletním vyloučení?', a: 'Hlavně zeleninu (listovou a zelenou, brokolici, cuketu, dýni, brambory), ovoce jako jablka, hrušky nebo meruňky, maso jako králičí, vepřové, jehněčí nebo kachnu a obiloviny jako rýži, pohanku, jáhly nebo kukuřici. Více najdete v článku <a href="/pruvodce/eliminacni-dieta/bezpecne-potraviny/">Bezpečné potraviny</a>.' },
+      { q: 'Co jíst při kompletním vyloučení?', a: 'Hlavně zeleninu (listovou a zelenou, brokolici, cuketu, dýni, brambory), ovoce jako jablka, hrušky nebo meruňky, maso jako králičí, vepřové, jehněčí nebo kachnu a obiloviny jako rýži, pohanku, jáhly nebo kukuřici. Více najdeš v článku <a href="/pruvodce/eliminacni-dieta/bezpecne-potraviny/">Bezpečné potraviny</a>.' },
       { q: 'Co když se stav ani po kompletním vyloučení nezlepší?', a: 'Po pár dnech se i tak začíná s <a href="/pruvodce/eliminacni-dieta/testovani-alergenu/">testováním alergenů</a>. Ke zlepšení může dojít až se zařazením správných potravin – v přísném vyřazování se nepokračuje.' },
       { q: 'Můžu při eliminační dietě jíst uzeniny?', a: 'V této fázi ne – uzeniny často obsahují přidané látky, které mohou zhoršovat ekzém. Lepší je domácí pečené maso.' },
     ],
@@ -148,11 +148,11 @@ export const articles = [
     description: 'Jak po eliminační dietě vracet alergeny zpět: kdy začít, jak dlouho jeden alergen testovat, testování přes mateřské mléko a co dělat při reakci.',
     cover: `${SB}/3888x2592/5824dd3bce/test.jpg`,
     coverAlt: 'Ochutnávání plátku citronu',
-    summary: 'Testování alergenů zjišťuje hlavně to, co dítěti už vadit nemusí. Alergeny se zkoušejí jeden po druhém, obvykle 3 dny se stoupající dávkou. Pokud kojíte, testuje se nejdřív přes mateřské mléko. Testování má smysl opakovat každé 2–3 měsíce.',
+    summary: 'Testování alergenů zjišťuje hlavně to, co dítěti už vadit nemusí. Alergeny se zkoušejí jeden po druhém, obvykle 3 dny se stoupající dávkou. Pokud kojíš, testuje se nejdřív přes mateřské mléko. Testování má smysl opakovat každé 2–3 měsíce.',
     faq: [
       { q: 'Jak dlouho testovat jeden alergen?', a: 'Většinou stačí 3 dny: první den menší dávka, druhý den větší, třetí den plná porce. U miminek a citlivých dětí se začíná velmi malým množstvím – někdy stačí jen ochutnání.' },
       { q: 'Za jak dlouho se projeví reakce přes mateřské mléko?', a: 'Často se zpožděním 12–24 hodin, někdy i déle. Proto je potřeba dát testu dost času a neuspěchat závěry.' },
-      { q: 'Co dělat, když alergen neprojde?', a: 'Testování hned ukončete, počkejte na návrat k původnímu stavu (obvykle 1–3 dny) a teprve pak pokračujte dalším alergenem.' },
+      { q: 'Co dělat, když alergen neprojde?', a: 'Testování hned ukonči, počkej na návrat k původnímu stavu (obvykle 1–3 dny) a teprve pak pokračuj dalším alergenem.' },
       { q: 'Kdy testování zopakovat?', a: 'Každé 2–3 měsíce. Alergen, který dřív neprošel, často začne procházet – alespoň v určité podobě, například tepelně upravený.' },
     ],
   },
@@ -260,7 +260,7 @@ export const articles = [
       { q: 'Proč ekzém svědí víc v noci?', a: 'V noci klesá hladina kortizolu a svědění se často výrazně zhoršuje.' },
       { q: 'Co pomáhá na svědění ekzému u miminka?', a: 'Zinkové masti v tenké vrstvě, vlhké zábaly z vlažného řepíkového nebo heřmánkového čaje na 5–10 minut, odvedení pozornosti a v noci zakryté ručičky (bavlněné ponožky nebo speciální oděvy).' },
       { q: 'Mám dítěti zakazovat škrábání?', a: 'Ne. Zákaz zvyšuje stres a často vede k ještě silnější reakci. Lepší je škrábání přesměrovat – hrou, mazlením nebo jemným přidržením ručiček.' },
-      { q: 'Jak ošetřit rozškrábaný ekzém?', a: 'Místo jemně očistěte a vydezinfikujte, k podpoře hojení lze použít dračí krev. Důležité je zabránit zanesení infekce.' },
+      { q: 'Jak ošetřit rozškrábaný ekzém?', a: 'Místo jemně očisti a vydezinfikuj, k podpoře hojení lze použít dračí krev. Důležité je zabránit zanesení infekce.' },
     ],
   },
   {
@@ -276,7 +276,7 @@ export const articles = [
     summary: 'Ne každý červený flek je atopický ekzém. U miminek se často objevují opruzeniny, seboroická dermatitida (mléčná krusta), kontaktní reakce nebo bakteriální impetigo. Pokud se projevy opakují, nereagují na běžnou péči nebo je provází průjmy či neklid, je dobré hledat hlubší příčinu.',
     faq: [
       { q: 'Jak poznat mléčnou krustu od ekzému?', a: 'Seborea (mléčná krusta) se projevuje mastnými, žlutavými šupinami hlavně ve vlasech, v obočí a za ušima a obvykle výrazně nesvědí. U části dětí se ale může časem překlopit do atopického ekzému.' },
-      { q: 'Co je impetigo a kdy s ním k lékaři?', a: 'Povrchová bakteriální infekce kůže s mokvajícími ložisky a žlutými až medovými strupy, která se rychle šíří. S podezřením zajděte k pediatrovi nebo kožnímu lékaři – udělá stěr a určí léčbu.' },
+      { q: 'Co je impetigo a kdy s ním k lékaři?', a: 'Povrchová bakteriální infekce kůže s mokvajícími ložisky a žlutými až medovými strupy, která se rychle šíří. S podezřením zajdi k pediatrovi nebo kožnímu lékaři – udělá stěr a určí léčbu.' },
       { q: 'Proč se opruzeniny pořád vracejí?', a: 'Opakované nebo špatně se hojící opruzeniny mohou signalizovat přetížené střevo, reakci na složky stravy (alergii) nebo reakci na antibiotika.' },
       { q: 'Mám při vyrážce hned začít eliminační dietu?', a: 'Ne. Prvním krokem je jednoduchá přirozená strava a zklidnění prostředí (chemie, kosmetika, prací prostředky). Eliminačně-expoziční dieta má smysl, když se projevy opakují, přetrvávají nebo se přidávají další obtíže.' },
     ],

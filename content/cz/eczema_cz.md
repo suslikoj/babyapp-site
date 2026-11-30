@@ -78,7 +78,7 @@ Právě sledování těchto souvislostí je klíčové.
 
 ## Kdy jít s ekzémem k lékaři?
 
-Zpozornět byste měli, pokud se objeví:
+Zpozornět je na místě, pokud se objeví:
 
 - mokvání (vytékající tekutina)
 - rychlé zhoršení

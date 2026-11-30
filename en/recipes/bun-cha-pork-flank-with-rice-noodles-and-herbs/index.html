@@ -97,5 +97,6 @@ Prepare rice noodles according to package directions. Grate sweet potato, tear l
 (function(){const burger=document.getElementById('burger');const mobileNav=document.getElementById('mobileNav');if(!burger||!mobileNav)return;burger.addEventListener('click',()=>{const isOpen=burger.getAttribute('aria-expanded')==='true';burger.setAttribute('aria-expanded',String(!isOpen));mobileNav.hidden=isOpen;});mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{burger.setAttribute('aria-expanded','false');mobileNav.hidden=true;}));})();
 (function(){const y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();})();
 </script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

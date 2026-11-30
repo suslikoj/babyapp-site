@@ -111,4 +111,4 @@ To znamená, že:
 - u jednoho dítěte se mohou vyskytovat oba typy zároveň
 
 Nejspolehlivější cestou k rozpoznání potravinových spouštěčů je **dobře vedená eliminačně-expoziční dieta**, při které se podezřelé potraviny dočasně vynechají a následně řízeně znovu zavádějí.  
-Tato aplikace je navržena tak, aby vás tímto procesem **bezpečně a srozumitelně provedla krok za krokem**.
+Tato aplikace je navržena tak, aby tě tímto procesem **bezpečně a srozumitelně provedla krok za krokem**.

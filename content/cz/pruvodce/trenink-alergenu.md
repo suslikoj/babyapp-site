@@ -14,7 +14,7 @@ Skutečné „vyřešení“ alergie nenastává ve chvíli, kdy je alergen vyř
 
 S tréninkem alergenů se začíná **až po dokončení testování**, tedy ve chvíli, kdy:
 
-- víte, které alergeny dítěti vadí,
+- víš, které alergeny dítěti vadí,
 - a jaké **nejmenší množství** daného alergenu dítě snese bez reakce.
 
 Trénink je vhodný zejména u alergenů, které mají tendenci se při dlouhodobém vyřazení **prohlubovat** (např. mléko, lepek).
@@ -25,7 +25,7 @@ Trénink je vhodný zejména u alergenů, které mají tendenci se při dlouhodo
 - dávka se podává **pravidelně**:
   - minimálně 1x za 14 dní
   - maximálně tolik kolik zvládne bez reakcí
-- dávku **nezvyšujete rychle**, vždy podle reakce dítěte.
+- dávku **nezvyšuješ rychle**, vždy podle reakce dítěte.
 
 Důležité je, aby dávka odpovídala tomu, **jak silnou reakci alergen dříve vyvolával**.  
 Příliš vysoká dávka může naopak vést ke zhoršení stavu.
